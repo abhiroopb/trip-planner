@@ -1,0 +1,17 @@
+# local secrets / Android builds
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+local.properties
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+tmp/
+android/app/build/
+.DS_Store
+*.p12
+*.pem

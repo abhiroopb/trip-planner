@@ -1,0 +1,14 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Trip Planner logo</title>
+  <rect width="1024" height="1024" rx="184" fill="#00395D"/>
+  <g transform="translate(512 512) scale(1.9)">
+    <circle r="138" fill="none" stroke="#00AEEF" stroke-width="24"/>
+    <circle r="92" fill="none" stroke="#A5EAFF" stroke-width="10" opacity="0.86"/>
+    <circle r="28" fill="#F6F1E6"/>
+    <circle r="12" fill="#00395D"/>
+    <path d="M0 -194 L27 -74 L0 -96 L-27 -74 Z" fill="#F6F1E6"/>
+    <path d="M0 194 L27 74 L0 96 L-27 74 Z" fill="#F6F1E6"/>
+    <path d="M194 0 L74 27 L96 0 L74 -27 Z" fill="#00AEEF"/>
+    <path d="M-194 0 L-74 27 L-96 0 L-74 -27 Z" fill="#00AEEF"/>
+  </g>
+</svg>
